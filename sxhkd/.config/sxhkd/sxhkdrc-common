@@ -67,7 +67,7 @@ super + o ; g ; e
 
 ## Password
 super + o ; p
-  bwmenu --auto-lock 86400
+  ~/.config/sxhkd/scripts/rofi_bitwarden.sh
 
 ## Emacs client
 super + o ; c ; c

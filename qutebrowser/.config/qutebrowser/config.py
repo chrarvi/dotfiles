@@ -62,9 +62,5 @@ config.bind('<right>', "move-to-next-char" ,mode='caret')
 config.bind('<up>', "move-to-prev-line" ,mode='caret')
 config.bind('<down>', "move-to-next-line" ,mode='caret')
 
-c.aliases["zotero"] = "spawn --userscript qute-zotero.py"
-config.bind(",z", "zotero")
-c.aliases["Zotero"] = "hint links userscript qute-zotero.py"
-config.bind(",Z", "Zotero")
 c.aliases["zite"] = "spawn --userscript qute-zite.py"
 config.bind(",x", "zite")

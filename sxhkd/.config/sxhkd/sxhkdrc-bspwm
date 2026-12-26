@@ -91,7 +91,7 @@ super + {1-9,0}
 
 # focus the leaf node corresponding to the number on the focused desktop
 alt + super + {1-9,0}
-    bspc node -f $(bspc query -N -n .leaf -d focused | sed -n "{1-9,0} p")
+    bspc node -f $(bspc query -N -n .leaf. -d focused | sed -n "{1-9,0} p")
 #
 # preselect
 #
